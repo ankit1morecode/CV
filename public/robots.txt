@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://my-online-story-72.lovable.app/sitemap.xml
